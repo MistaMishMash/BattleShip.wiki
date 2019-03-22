@@ -6,9 +6,9 @@ Each players fleet consists of 5 ships: a Carrier that consists of 5 holes, a Ba
 
 Each player takes turns to "Call a shot". To call a shot, you declare which square you are targeting using the grid coordinates assigned to that square, such as "D-4", which is the fourth square across in the D row. Your opponent then declares if its a hit or if its a miss and you mark it down with the appropriate marker. 
 
-If your opponent targets a square that contains a ship, you say the square followed by "Hit!" and you place one of the red pins in the hole of that square. Your opponent then places a red pin in their targeting grid to represent that shot being a hit. 
+If your opponent targets a square that contains a ship, you say the square followed by "Hit!" and you place one of the red pins in the hole of that square. Your opponent then marks it with a hit in their targeting grid to represent that shot being a hit. For the pen-and-paper version, you mark it with a X, and with a boardgame you mark it with a red pin. 
 
-If your opponent targets a square that does not contain a ship, you say the square followed by "Miss!" and your opponent places a white pin in the corresponding square in their targeting grid to represent the shot being a miss. An optional rule also gets the defending player to place a white pin in the square to represent the miss, but this rule is not required. 
+If your opponent targets a square that does not contain a ship, you say the square followed by "Miss!" and your opponent marks it with a miss in the corresponding square in their targeting grid to represent the shot being a miss. For the pen-and-paper version, you mark it with a O, and with a boardgame you mark it with a white pin. An optional rule also gets the defending player marks it with a miss in the square to represent the miss, but this rule is not required. 
 
 In order to win the game, you need to sink your opponents entire fleet. This is accomplished by targeting every square that is occupied by a ship. When every square that a single ship fills is targeted, the ship is sunk; when a ship is sunk, you say "Hit, you sunk my" followed by the name of the ship that was sunk. 
 
