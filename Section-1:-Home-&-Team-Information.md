@@ -1,5 +1,3 @@
-Welcome to the BattleShip wiki, created by team 4!
-
 Team Members:
 
 * Sarah van den Bovenkamp 	- 100718507
