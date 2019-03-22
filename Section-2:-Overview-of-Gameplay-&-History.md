@@ -4,3 +4,4 @@ The game of BattleShip is played on a square grid, generically a 10x10 space. Th
 
 ## History:
 
+BattleShip has its origins in World War I.
